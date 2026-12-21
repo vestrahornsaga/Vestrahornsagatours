@@ -65,6 +65,11 @@ img,video{max-width:100%}
 .cal-note{color:#4d4656;background:#ffffff;border:1px dashed #cfc7d8;border-radius:10px;padding:16px;margin:0}
 .cal-nav:focus-visible,.cal-day:focus-visible,.cal-join:focus-visible{outline:2px solid #4a2c6e;outline-offset:2px}
 @media (max-width:480px){.cal-day{min-height:48px;padding:3px}.cal-count{font-size:12px}.cal-day.has .cal-num{font-size:10px;top:2px;left:4px}}
+.cal-day.closed{position:relative;align-items:center;justify-content:center;background:repeating-linear-gradient(135deg,#ece8f0 0 6px,#f7f5f9 6px 12px);color:#8a8094;cursor:not-allowed}
+.cal-day.closed .cal-num{position:absolute;top:4px;left:6px;font-size:11px}
+.cal-na{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;text-align:center;line-height:1.15}
+.cal-legend span.na::before{background:repeating-linear-gradient(135deg,#cfc7d8 0 3px,#f7f5f9 3px 6px)}
+@media (max-width:480px){.cal-na{display:none}.cal-day.closed .cal-num{font-size:10px;top:2px;left:4px}}
 .cal-open{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.22);border-radius:4px;padding:1px 5px}
 .cal-other{margin-top:16px;background:#ffffff;border:1px dashed #4a2c6e;border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 .cal-other h4{margin:0;font-family:Montserrat,sans-serif;font-size:17px;color:#231f29}
@@ -280,9 +285,9 @@ img,video{max-width:100%}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
 <div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Mæting</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Viking Cafe, Horni, 781 Höfn.</p></div>
 <div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Hópastærð</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Litlir hópar, 2 til 10 manns. Ertu ein/n á ferð? Sendu okkur samt bókunarbeiðni og við reynum að finna fyrir þig hóp (ferðir eru farnar með að lágmarki 2 þátttakendum). Verð fyrir einkahópa eftir samkomulagi.</p></div>
-<div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Tungumál</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Leiðsögn á ensku, spænsku eða katalónsku.</p></div>
+<div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Tungumál</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Leiðsögn á ensku eða spænsku.</p></div>
 <div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Greiðsla</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Greitt á staðnum á Viking Cafe og tekið er við kortum. Engin fyrirframgreiðsla.</p></div>
-<div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Hvað á að taka með</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Gönguskó, vatnsheldan jakka og buxur, hlý föt, húfu og vettlinga, vatn og nesti. Á veturna þarftu að koma með eigin brodda, þeir fylgja ekki ferðinni.</p></div>
+<div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Hvað á að taka með</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Gönguskó, vatnsheldan jakka og buxur, hlý föt, húfu og vettlinga, vatn og nesti.</p></div>
 <div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px; background: #f7f5f9"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Veðuráætlun</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Öryggið er í fyrirrúmi. Ef fjallið er ekki öruggt skiptum við yfir í Stokksnes Saga Tour og þú greiðir lægra verðið. Ef engin ferð er möguleg er ferðinni aflýst þér að kostnaðarlausu.</p></div>
 </div>
 </section>
@@ -300,7 +305,7 @@ img,video{max-width:100%}
 <p style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.14em; color: #4a2c6e">HITTU LEIÐSÖGUMANNINN</p>
 <h2 style="margin: 0 0 16px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 36px">Hæ, ég heiti Sergi</h2>
 <p style="margin: 0 0 14px; color: #4d4656; max-width: 600px">Ég er frá Barcelona og síðustu tvö ár hef ég búið og starfað hér við Vestrahorn, á Viking Cafe. Ég elska náttúruna og Ísland, og þetta fjall er orðið heimilið mitt.</p>
-<p style="margin: 0; color: #4d4656; max-width: 600px">Ég leiðsegi sjálfur í öllum Saga ferðum, á ensku, spænsku eða katalónsku. Allar myndir og myndbönd á þessari síðu eru mín. Mig langar að sýna þér þennan stað eins og ég sé hann á hverjum degi.</p>
+<p style="margin: 0; color: #4d4656; max-width: 600px">Ég leiðsegi sjálfur í öllum Saga ferðum, á ensku eða spænsku. Allar myndir og myndbönd á þessari síðu eru mín. Mig langar að sýna þér þennan stað eins og ég sé hann á hverjum degi.</p>
 </div>
 </div>
 </section>
@@ -324,7 +329,7 @@ img,video{max-width:100%}
 <div class="cal-card">
 <div class="cal-head"><button type="button" class="cal-nav" id="cal-prev" aria-label="Fyrri mánuður">‹</button><h3 id="cal-month" aria-live="polite"></h3><button type="button" class="cal-nav" id="cal-next" aria-label="Næsti mánuður">›</button></div>
 <div class="cal-grid" id="cal-grid"></div>
-<div class="cal-legend"><span style="--c:#4a2c6e">Vestrahorn Saga Tour</span><span style="--c:#2f7a8a">Stokksnes Saga Tour</span></div>
+<div class="cal-legend"><span style="--c:#4a2c6e">Vestrahorn Saga Tour</span><span style="--c:#2f7a8a">Stokksnes Saga Tour</span><span class="na">Ekki í boði</span></div>
 </div>
 </div>
 <div style="min-width: 0">
@@ -379,7 +384,7 @@ img,video{max-width:100%}
 <script>
 /* TOUR CALENDAR: reads /calendar.csv (one line per tour day: date,tour,people). Edit that file in GitHub. */
 (function(){
-var T={"booked": "bókaðir", "left_one": "1 sæti laust", "left_n": "{n} sæti laus", "full": "Fullbókað", "join": "Bóka þennan dag", "empty": "Engir ferðadagar eru fyrirhugaðir enn. Sendu bókunarbeiðni með óskadagsetningu og þú gætir byrjað fyrsta hópinn.", "error": "Ekki tókst að hlaða dagatalinu. Þú getur samt sent bókunarbeiðni hér fyrir neðan.", "weekdays": ["Mán", "Þri", "Mið", "Fim", "Fös", "Lau", "Sun"], "locale": "is-IS", "vname": "Vestrahorn Saga Tour", "sname": "Stokksnes Saga Tour", "open": "Opið", "open_long": "Opið · vertu fyrst/ur til að bóka"}, MAX=10, tours=[], view=null, first=null, last=null;
+var T={"booked": "bókaðir", "left_one": "1 sæti laust", "left_n": "{n} sæti laus", "full": "Fullbókað", "join": "Bóka þennan dag", "empty": "Engir ferðadagar eru fyrirhugaðir enn. Sendu bókunarbeiðni með óskadagsetningu og þú gætir byrjað fyrsta hópinn.", "error": "Ekki tókst að hlaða dagatalinu. Þú getur samt sent bókunarbeiðni hér fyrir neðan.", "weekdays": ["Mán", "Þri", "Mið", "Fim", "Fös", "Lau", "Sun"], "locale": "is-IS", "vname": "Vestrahorn Saga Tour", "sname": "Stokksnes Saga Tour", "na": "Ekki í boði", "na_msg": "Því miður er ekki í boði þennan dag. Veldu annan dag.", "open": "Opið", "open_long": "Opið · vertu fyrst/ur til að bóka"}, MAX=10, closed={}, tours=[], view=null, first=null, last=null;
 var today=new Date(); today.setHours(0,0,0,0);
 function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
 function key(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
@@ -390,11 +395,16 @@ function parse(txt){
     var p=line.split(/[,;]/).map(function(s){return s.trim()});
     if(!/^\d{4}-\d{2}-\d{2}$/.test(p[0]))return;
     var d=new Date(p[0]+"T00:00:00"); if(isNaN(d))return;
+    if(/^(cerrado|closed|no|x)/i.test(p[1]||"")){
+      var e=/^\d{4}-\d{2}-\d{2}$/.test(p[2]||"")?new Date(p[2]+"T00:00:00"):d;
+      for(var c=new Date(d);c<=e;c.setDate(c.getDate()+1))closed[key(c)]=1;
+      return;
+    }
     var s=/^s/i.test(p[1]||"")?"s":"v";
     var n=Math.max(0,Math.min(MAX,parseInt(p[2],10)||0));
     out.push({date:d,key:p[0],type:s,people:n});
   });
-  return out.sort(function(a,b){return a.date-b.date});
+  return out.filter(function(x){return !closed[x.key]}).sort(function(a,b){return a.date-b.date});
 }
 function tourName(x){return x.type==="s"?T.sname:T.vname}
 function left(x){var n=MAX-x.people;return n<=0?T.full:(n===1?T.left_one:T.left_n.replace("{n}",n))}
@@ -417,7 +427,10 @@ function renderMonth(){
     var date=new Date(view.getFullYear(),view.getMonth(),d), k=key(date);
     var here=tours.filter(function(x){return x.key===k});
     var cell;
-    if(here.length&&date>=today){
+    if(closed[k]&&date>=today){
+      cell=el("div","cal-day closed"); cell.setAttribute("aria-label",date.toLocaleDateString(T.locale,{weekday:"long",day:"numeric",month:"long"})+": "+T.na);
+      cell.append(el("span","cal-num",String(d)),el("span","cal-na",T.na)); grid.append(cell); continue;
+    } else if(here.length&&date>=today){
       cell=el("button","cal-day has "+here[0].type+(here[0].people>=MAX?" full":"")); cell.type="button";
       (function(x){cell.addEventListener("click",function(){join(x)})})(here[0]);
       cell.setAttribute("aria-label",date.toLocaleDateString(T.locale,{weekday:"long",day:"numeric",month:"long"})+": "+here.map(function(x){return tourName(x)+", "+x.people+"/"+MAX+" "+T.booked}).join("; "));
@@ -455,6 +468,8 @@ function setup(){
   document.getElementById("cal-next").onclick=function(){view=new Date(view.getFullYear(),view.getMonth()+1,1);renderMonth()};
   renderMonth(); renderList();
 }
+var din=document.querySelector('#contact form [name="date"]');
+if(din){var chk=function(){din.setCustomValidity(closed[din.value]?T.na_msg:"")};din.addEventListener("input",chk);din.addEventListener("change",chk);var fm=din.form;if(fm)fm.addEventListener("submit",function(ev){chk();if(!din.checkValidity()){ev.preventDefault();din.reportValidity()}})}
 fetch("/calendar.csv",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.text()})
 .then(function(txt){tours=parse(txt);setup()})
 .catch(function(){tours=[];setup();var l=document.getElementById("cal-list");l.replaceChildren(el("li","cal-note",T.error))});
