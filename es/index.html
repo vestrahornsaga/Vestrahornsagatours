@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-bookings="soon">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -119,7 +119,16 @@ img,video{max-width:100%}
 @media (max-width:640px){.gal-grid{columns:2;column-gap:8px}.gal-item{margin-bottom:8px}.gal-item span{display:none}.lb .lb-prev,.lb .lb-next{top:auto;bottom:16px;transform:none}}
 @media (prefers-reduced-motion:reduce){.gal-item img{transition:none}}
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TravelAgency", "@id": "https://vestrahorn-saga-tours.vercel.app/#org", "name": "Vestrahorn Saga Tours", "url": "https://vestrahorn-saga-tours.vercel.app/es/", "email": "vestrahornsaga@gmail.com", "image": "https://vestrahorn-saga-tours.vercel.app/assets/hero-viking-village.jpg", "address": {"@type": "PostalAddress", "streetAddress": "Horni (Viking Cafe)", "postalCode": "781", "addressLocality": "Höfn", "addressCountry": "IS"}, "sameAs": ["https://instagram.com/vestrahornsaga"], "priceRange": "13.000–24.000 ISK"}, {"@type": "TouristTrip", "name": "Vestrahorn Saga Tour", "description": "Paseo guiado por Stokksnes y ruta de montaña por el Vestrahorn, terminando en el poblado vikingo con una bebida, un snack y hoguera con sagas vikingas. No incluye comidas. De 10:00 a 18:00 aprox.", "image": "https://vestrahorn-saga-tours.vercel.app/assets/vestrahorn-peaks.jpg", "url": "https://vestrahorn-saga-tours.vercel.app/es/#tours", "inLanguage": "es", "provider": {"@id": "https://vestrahorn-saga-tours.vercel.app/#org"}, "offers": {"@type": "AggregateOffer", "lowPrice": "20000", "highPrice": "24000", "priceCurrency": "ISK", "availability": "https://schema.org/InStock", "url": "https://vestrahorn-saga-tours.vercel.app/es/#contact"}}, {"@type": "TouristTrip", "name": "Stokksnes Saga Tour", "description": "Paseo guiado fácil por la península de Stokksnes, terminando en el poblado vikingo con una bebida, un snack y hoguera con sagas vikingas. No incluye comidas. De 13:00 a 18:00 aprox.", "image": "https://vestrahorn-saga-tours.vercel.app/assets/stokksnes-beach.jpg", "url": "https://vestrahorn-saga-tours.vercel.app/es/#tours", "inLanguage": "es", "provider": {"@id": "https://vestrahorn-saga-tours.vercel.app/#org"}, "offers": {"@type": "AggregateOffer", "lowPrice": "13000", "highPrice": "17000", "priceCurrency": "ISK", "availability": "https://schema.org/InStock", "url": "https://vestrahorn-saga-tours.vercel.app/es/#contact"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "TravelAgency", "@id": "https://vestrahorn-saga-tours.vercel.app/#org", "name": "Vestrahorn Saga Tours", "url": "https://vestrahorn-saga-tours.vercel.app/es/", "email": "vestrahornsaga@gmail.com", "image": "https://vestrahorn-saga-tours.vercel.app/assets/hero-viking-village.jpg", "address": {"@type": "PostalAddress", "streetAddress": "Horni (Viking Cafe)", "postalCode": "781", "addressLocality": "Höfn", "addressCountry": "IS"}, "sameAs": ["https://instagram.com/vestrahornsaga"], "priceRange": "13.000–24.000 ISK"}, {"@type": "TouristTrip", "name": "Vestrahorn Saga Tour", "description": "Paseo guiado por Stokksnes y ruta de montaña por el Vestrahorn, terminando en el poblado vikingo con una bebida, un snack y hoguera con sagas vikingas. No incluye comidas. De 10:00 a 18:00 aprox.", "image": "https://vestrahorn-saga-tours.vercel.app/assets/vestrahorn-peaks.jpg", "url": "https://vestrahorn-saga-tours.vercel.app/es/#tours", "inLanguage": "es", "provider": {"@id": "https://vestrahorn-saga-tours.vercel.app/#org"}, "offers": {"@type": "AggregateOffer", "lowPrice": "20000", "highPrice": "24000", "priceCurrency": "ISK", "availability": "https://schema.org/PreOrder", "url": "https://vestrahorn-saga-tours.vercel.app/es/#contact"}}, {"@type": "TouristTrip", "name": "Stokksnes Saga Tour", "description": "Paseo guiado fácil por la península de Stokksnes, terminando en el poblado vikingo con una bebida, un snack y hoguera con sagas vikingas. No incluye comidas. De 13:00 a 18:00 aprox.", "image": "https://vestrahorn-saga-tours.vercel.app/assets/stokksnes-beach.jpg", "url": "https://vestrahorn-saga-tours.vercel.app/es/#tours", "inLanguage": "es", "provider": {"@id": "https://vestrahorn-saga-tours.vercel.app/#org"}, "offers": {"@type": "AggregateOffer", "lowPrice": "13000", "highPrice": "17000", "priceCurrency": "ISK", "availability": "https://schema.org/PreOrder", "url": "https://vestrahorn-saga-tours.vercel.app/es/#contact"}}]}</script>
+<style>
+/* RESERVAS: con data-bookings="soon" en <html> el formulario y los botones de reservar se ocultan. Para abrir reservas, borra data-bookings="soon" de <html> en las tres páginas. */
+[data-bookings="soon"] .bk-open,[data-bookings="soon"] #contact form,[data-bookings="soon"] .cal-other{display:none !important}
+html:not([data-bookings="soon"]) .bk-soon{display:none !important}
+.bk-notice{flex:999 1 420px;min-width:0;background:#ffffff;color:#231f29;border-radius:12px;padding:28px;box-sizing:border-box}
+.bk-notice h3{margin:0 0 10px;font-family:Montserrat,sans-serif;font-size:22px;color:#4a2c6e}
+.bk-notice p{margin:0 0 16px;color:#4d4656}
+.bk-notice a.ig{display:inline-block;padding:12px 22px;background:#4a2c6e;color:#ffffff;text-decoration:none;border-radius:6px;font-family:Montserrat,sans-serif;font-weight:600}
+</style>
 </head>
 <body>
 <div style="background: #ffffff; color: #231f29; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6; min-width: 0">
@@ -139,7 +148,7 @@ img,video{max-width:100%}
 <a class="nav-link" href="#guide" style="color: #231f29; text-decoration: none">Tu guía</a>
 <a class="nav-link" href="#faq" style="color: #231f29; text-decoration: none">Preguntas</a>
 <a class="nav-link" href="#calendar" style="color: #231f29; text-decoration: none">Calendario</a>
-<a href="#contact" style="padding: 10px 18px; background: #4a2c6e; color: #ffffff; text-decoration: none; border-radius: 6px">Reservar</a>
+<a href="#contact" style="padding: 10px 18px; background: #4a2c6e; color: #ffffff; text-decoration: none; border-radius: 6px"><span class="bk-open">Reservar</span><span class="bk-soon">Próximamente</span></a>
 <span class="lang-switch" style="display: inline-flex; gap: 14px; align-items: center"><a href="/" hreflang="en" lang="en" title="English" style="color: #6b6473; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 5px"><svg width="20" height="14" viewBox="0 0 60 42" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"><clipPath id="fl-gb-t"><path d="M30,21 h30 v21 z v21 h-30 z h-30 v-21 z v-21 h30 z"/></clipPath><rect width="60" height="42" fill="#012169"/><path d="M0,0 L60,42 M60,0 L0,42" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,42 M60,0 L0,42" clip-path="url(#fl-gb-t)" stroke="#C8102E" stroke-width="5"/><path d="M30,0 v42 M0,21 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v42 M0,21 h60" stroke="#C8102E" stroke-width="7"/></svg>EN</a><span aria-current="true" style="color: #4a2c6e; font-weight: 700; display: inline-flex; align-items: center; gap: 5px"><svg width="20" height="14" viewBox="0 0 30 21" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"><rect width="30" height="21" fill="#AA151B"/><rect y="5.25" width="30" height="10.5" fill="#F1BF00"/></svg>ES</span><a href="/is/" hreflang="is" lang="is" title="Íslenska" style="color: #6b6473; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 5px"><svg width="20" height="14" viewBox="0 0 25 18" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"><rect width="25" height="18" fill="#02529C"/><path d="M0 9h25M9 0v18" stroke="#fff" stroke-width="4"/><path d="M0 9h25M9 0v18" stroke="#DC1E35" stroke-width="2"/></svg>IS</a></span>
 </nav>
 <nav class="mnav" aria-label="Principal (móvil)"><a href="#tours">Tours</a><a href="#village">Poblado vikingo</a><a href="#video">Vídeo</a><a href="#gallery">Galería</a><a href="#info">Información</a><a href="#guide">Tu guía</a><a href="#faq">Preguntas</a><a href="#calendar">Calendario</a></nav>
@@ -178,7 +187,7 @@ img,video{max-width:100%}
 <div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; font-weight: 600">
 <span style="padding: 5px 12px; background: #efe9f5; color: #4a2c6e; border-radius: 999px">Día completo · 10:00–18:00</span>
 <span style="padding: 5px 12px; background: #efe9f5; color: #4a2c6e; border-radius: 999px">Aprox. 16 km · aprox. 800 m de desnivel</span>
-<span style="padding: 5px 12px; background: #efe9f5; color: #4a2c6e; border-radius: 999px">Nivel medio</span>
+<span style="padding: 5px 12px; background: #efe9f5; color: #4a2c6e; border-radius: 999px">Nivel medio · desde 12 años</span>
 <span style="padding: 5px 12px; background: #fdeee3; color: #8a4a17; border-radius: 999px">Mayo 20.000 ISK · jun–sep 24.000 ISK</span>
 <span style="padding: 5px 12px; background: #e3f3ec; color: #1f6b4a; border-radius: 999px">Grupos de 5+: 10% de descuento</span>
 <span style="padding: 5px 12px; background: #e3f3ec; color: #1f6b4a; border-radius: 999px">Cancelación gratuita</span>
@@ -191,7 +200,7 @@ img,video{max-width:100%}
 <li>Un pequeño snack junto al fuego</li>
 <li>Una bebida por persona</li>
 </ul>
-<a href="#contact" style="margin-top: auto; align-self: flex-start; padding: 13px 24px; background: #4a2c6e; color: #ffffff; text-decoration: none; font-family: Montserrat, sans-serif; font-weight: 600; border-radius: 6px">Reservar este tour</a>
+<a href="#contact" style="margin-top: auto; align-self: flex-start; padding: 13px 24px; background: #4a2c6e; color: #ffffff; text-decoration: none; font-family: Montserrat, sans-serif; font-weight: 600; border-radius: 6px"><span class="bk-open">Reservar este tour</span><span class="bk-soon">Reservas próximamente</span></a>
 </div>
 </article>
 
@@ -206,8 +215,9 @@ img,video{max-width:100%}
 <div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; font-weight: 600">
 <span style="padding: 5px 12px; background: #efe9f5; color: #4a2c6e; border-radius: 999px">Tarde · 13:00–18:00</span>
 <span style="padding: 5px 12px; background: #efe9f5; color: #4a2c6e; border-radius: 999px">Aprox. 5 h</span><span style="padding: 5px 12px; background: #efe9f5; color: #4a2c6e; border-radius: 999px">Aprox. 9 km · ruta llana</span>
-<span style="padding: 5px 12px; background: #efe9f5; color: #4a2c6e; border-radius: 999px">Fácil · todas las edades</span>
+<span style="padding: 5px 12px; background: #efe9f5; color: #4a2c6e; border-radius: 999px">Fácil · desde 6 años</span>
 <span style="padding: 5px 12px; background: #fdeee3; color: #8a4a17; border-radius: 999px">Mar–may 13.000 ISK · jun–sep 17.000 ISK</span>
+<span style="padding: 5px 12px; background: #fdeee3; color: #8a4a17; border-radius: 999px">6–11 años: mitad de precio</span>
 <span style="padding: 5px 12px; background: #e3f3ec; color: #1f6b4a; border-radius: 999px">Grupos de 5+: 10% de descuento</span>
 <span style="padding: 5px 12px; background: #e3f3ec; color: #1f6b4a; border-radius: 999px">Cancelación gratuita</span>
 </div>
@@ -218,7 +228,7 @@ img,video{max-width:100%}
 <li>Un pequeño snack junto al fuego</li>
 <li>Una bebida por persona</li>
 </ul>
-<a href="#contact" style="margin-top: auto; align-self: flex-start; padding: 13px 24px; background: #4a2c6e; color: #ffffff; text-decoration: none; font-family: Montserrat, sans-serif; font-weight: 600; border-radius: 6px">Reservar este tour</a>
+<a href="#contact" style="margin-top: auto; align-self: flex-start; padding: 13px 24px; background: #4a2c6e; color: #ffffff; text-decoration: none; font-family: Montserrat, sans-serif; font-weight: 600; border-radius: 6px"><span class="bk-open">Reservar este tour</span><span class="bk-soon">Reservas próximamente</span></a>
 </div>
 </article>
 
@@ -292,7 +302,7 @@ img,video{max-width:100%}
 <h2 style="margin: 0 0 32px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 38px">Información práctica</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
 <div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Punto de encuentro</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Viking Cafe, Horni, 781 Höfn. El Vestrahorn Saga Tour sale a las 10:00 y el Stokksnes Saga Tour a las 13:00. Los dos terminan hacia las 18:00.</p></div>
-<div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Tamaño del grupo</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Grupos pequeños de 2 a 10 personas. ¿Viajas solo? Envía igualmente tu solicitud e intentaremos juntarte con un grupo (los tours salen con un mínimo de 2 personas). Grupos de 5 o más que reservan juntos: 10% de descuento. ¿Quieres el tour solo para tu grupo? Pídenos precio para un tour privado.</p></div>
+<div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Tamaño del grupo</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Grupos pequeños de 2 a 10 personas. ¿Viajas solo? Envía igualmente tu solicitud e intentaremos juntarte con un grupo (los tours salen con un mínimo de 2 personas). Grupos de 5 o más que reservan juntos: 10% de descuento. ¿Quieres el tour solo para tu grupo? Pídenos precio para un tour privado. Edad mínima: 6 años en el Stokksnes Saga Tour y 12 en el Vestrahorn Saga Tour. Los menores de 18 deben ir con un adulto. Los niños de 6 a 11 años pagan la mitad en el Stokksnes Saga Tour: 6.500 ISK (marzo a mayo) o 8.500 ISK (junio a septiembre).</p></div>
 <div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Idiomas</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Guiado en inglés o en español.</p></div>
 <div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Pago y cancelación</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Se paga el mismo día en el Viking Cafe, con tarjeta. No hace falta pagar por adelantado. Cancelación gratuita: si cambian tus planes, avísanos lo antes posible, como mínimo 24 horas antes, para que podamos dar tu plaza a otra persona. Te enviaremos un recordatorio 48 horas antes del tour.</p></div>
 <div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Qué llevar</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Botas de montaña, chaqueta y pantalón impermeables, ropa de abrigo, gorro y guantes, agua y tu propia comida para el día (no incluye comidas).</p></div>
@@ -322,6 +332,7 @@ img,video{max-width:100%}
 <h2 style="margin: 0 0 28px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 38px">Preguntas frecuentes</h2>
 <details style="border-bottom: 1px solid #ece8f0; padding: 18px 0"><summary style="font-family: Montserrat, sans-serif; font-weight: 600; font-size: 17px">¿Qué tour elijo?</summary><p style="margin: 10px 0 0; color: #4d4656">Elige el Vestrahorn Saga Tour si quieres la experiencia completa: el paseo por Stokksnes y un día entero de montaña. Elige el Stokksnes Saga Tour si prefieres el mismo paseo y la misma velada sin la gran subida, o si vas justo de tiempo.</p></details>
 <details style="border-bottom: 1px solid #ece8f0; padding: 18px 0"><summary style="font-family: Montserrat, sans-serif; font-weight: 600; font-size: 17px">¿Necesito experiencia en montaña?</summary><p style="margin: 10px 0 0; color: #4d4656">Para el Stokksnes Saga Tour, no. El Vestrahorn Saga Tour es una ruta de nivel medio: la subida y la bajada son empinadas en algunos tramos, así que es mejor que estés acostumbrado a caminar por montaña. No hace falta experiencia en escalada.</p></details>
+<details style="border-bottom: 1px solid #ece8f0; padding: 18px 0"><summary style="font-family: Montserrat, sans-serif; font-weight: 600; font-size: 17px">¿Pueden venir niños?</summary><p style="margin: 10px 0 0; color: #4d4656">Sí, desde los 6 años en el Stokksnes Saga Tour, donde los niños de 6 a 11 años pagan la mitad (6.500 ISK de marzo a mayo y 8.500 ISK de junio a septiembre). El Vestrahorn Saga Tour es a partir de 12 años, con precio completo. Los menores de 18 deben ir con un adulto.</p></details>
 <details style="border-bottom: 1px solid #ece8f0; padding: 18px 0"><summary style="font-family: Montserrat, sans-serif; font-weight: 600; font-size: 17px">¿Está incluida la entrada?</summary><p style="margin: 10px 0 0; color: #4d4656">Sí. La entrada a la zona del Vestrahorn, una bebida y un pequeño snack por persona están incluidos en los dos tours. No incluye comidas.</p></details>
 <details style="border-bottom: 1px solid #ece8f0; padding: 18px 0"><summary style="font-family: Montserrat, sans-serif; font-weight: 600; font-size: 17px">¿Veremos la aurora boreal?</summary><p style="margin: 10px 0 0; color: #4d4656">Puede aparecer en noches oscuras y despejadas desde el otoño hasta principios de primavera, pero nunca está garantizada.</p></details>
 <details style="border-bottom: 1px solid #ece8f0; padding: 18px 0"><summary style="font-family: Montserrat, sans-serif; font-weight: 600; font-size: 17px">¿Está incluida la comida?</summary><p style="margin: 10px 0 0; color: #4d4656">Solo un pequeño snack junto al fuego, así que trae tu propia comida: un picnic y algo para la tarde. El tour de Vestrahorn dura unas 8 horas (10:00–18:00) y el de Stokksnes unas 5 (13:00–18:00). Si tienes alguna alergia, avísanos al reservar para que el snack sea seguro para ti.</p></details>
@@ -334,7 +345,8 @@ img,video{max-width:100%}
 <div style="min-width: 0">
 <p style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.14em; color: #4a2c6e">CALENDARIO DE TOURS</p>
 <h2 style="margin: 0 0 12px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 38px">Únete a un día de tour</h2>
-<p style="margin: 0 0 28px; color: #4d4656; font-size: 17px; max-width: 60ch">Estos son los días con tour previsto y cuántas personas se han apuntado. ¿Viajas solo o en pareja? Únete a un día en el que ya va más gente. ¿No ves una fecha que te vaya bien? Pide el día que quieras en el formulario de abajo.</p>
+<p style="margin: 0 0 28px; color: #4d4656; font-size: 17px; max-width: 60ch" class="bk-open">Estos son los días con tour previsto y cuántas personas se han apuntado. ¿Viajas solo o en pareja? Únete a un día en el que ya va más gente. ¿No ves una fecha que te vaya bien? Pide el día que quieras en el formulario de abajo.</p>
+<p style="margin: 0 0 28px; color: #4d4656; font-size: 17px; max-width: 60ch" class="bk-soon">Estos son los días de tour previstos para 2027. Las reservas abren pronto: sigue a @vestrahornsaga en Instagram para enterarte el primero.</p>
 <div class="cal-card">
 <div class="cal-head"><button type="button" class="cal-nav" id="cal-prev" aria-label="Mes anterior">‹</button><h3 id="cal-month" aria-live="polite"></h3><button type="button" class="cal-nav" id="cal-next" aria-label="Mes siguiente">›</button></div>
 <div class="cal-grid" id="cal-grid"></div>
@@ -352,11 +364,13 @@ img,video{max-width:100%}
 <div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 340px; min-width: 0">
 <h2 style="margin: 0 0 14px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 34px">Empieza tu aventura Saga</h2>
-<p style="margin: 0 0 24px; color: #e8def3">Dinos qué tour te interesa, qué fecha prefieres y cuántas personas sois. Te responderemos pronto.</p>
+<p style="margin: 0 0 24px; color: #e8def3" class="bk-open">Dinos qué tour te interesa, qué fecha prefieres y cuántas personas sois. Te responderemos pronto.</p>
+<p style="margin: 0 0 24px; color: #e8def3" class="bk-soon">Las reservas abren pronto. Sigue a @vestrahornsaga en Instagram para enterarte el primero, o escríbenos si tienes alguna pregunta.</p>
 <p style="margin: 0 0 10px; font-weight: 600"><a href="mailto:vestrahornsaga@gmail.com" style="color: inherit">vestrahornsaga@gmail.com</a></p>
 <p style="margin: 0 0 10px"><a href="https://instagram.com/vestrahornsaga" style="color: #ffffff; font-weight: 600">Instagram @vestrahornsaga</a></p>
 <p style="margin: 0; color: #e8def3">Punto de encuentro: Viking Cafe, Horni, 781 Höfn</p>
 </div>
+<div class="bk-notice bk-soon"><h3>Reservas próximamente</h3><p>Estamos terminando los últimos permisos y abriremos las reservas muy pronto. Síguenos en Instagram para enterarte el primero, o escríbenos si tienes alguna pregunta.</p><a class="ig" href="https://instagram.com/vestrahornsaga">Sigue a @vestrahornsaga</a></div>
 <!-- BOOKING FORM: sends to Formspree, which emails vestrahornsaga@gmail.com -->
 <form action="https://formspree.io/f/xwllakgp" method="POST" aria-label="Solicitud de reserva" style="flex: 999 1 420px; min-width: 0; background: #ffffff; color: #231f29; border-radius: 12px; padding: 28px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Tu nombre*<input name="name" required style="padding: 11px 12px; border: 1px solid #cfc7d8; border-radius: 6px; font: inherit; font-weight: 400"></label>
@@ -393,7 +407,8 @@ img,video{max-width:100%}
 <script>
 /* TOUR CALENDAR: reads /calendar.csv (one line per tour day: date,tour,people). Edit that file in GitHub. */
 (function(){
-var T={"booked": "apuntados", "left_one": "queda 1 plaza", "left_n": "quedan {n} plazas", "full": "Completo", "join": "Unirme a este día", "empty": "Todavía no hay días de tour previstos. Envía una solicitud con la fecha que prefieras y podrás abrir el primer grupo.", "error": "Ahora mismo no se puede cargar el calendario. Puedes enviar igualmente una solicitud de reserva abajo.", "weekdays": ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"], "locale": "es-ES", "vname": "Vestrahorn Saga Tour", "sname": "Stokksnes Saga Tour", "na": "No disponible", "na_msg": "Lo sentimos, ese día no estamos disponibles. Elige otro día, por favor.", "open": "Abierto", "open_long": "Abierto · sé el primero en apuntarte"}, MAX=10, closed={}, tours=[], view=null, first=null, last=null;
+var T={"booked": "apuntados", "left_one": "queda 1 plaza", "left_n": "quedan {n} plazas", "full": "Completo", "join": "Unirme a este día", "empty": "Todavía no hay días de tour previstos. Envía una solicitud con la fecha que prefieras y podrás abrir el primer grupo.", "error": "Ahora mismo no se puede cargar el calendario. Puedes enviar igualmente una solicitud de reserva abajo.", "weekdays": ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"], "locale": "es-ES", "vname": "Vestrahorn Saga Tour", "sname": "Stokksnes Saga Tour", "na": "No disponible", "na_msg": "Lo sentimos, ese día no estamos disponibles. Elige otro día, por favor.", "soon": "Próximamente", "open": "Abierto", "open_long": "Abierto · sé el primero en apuntarte"}, MAX=10, closed={}, tours=[], view=null, first=null, last=null;
+var SOON=document.documentElement.getAttribute("data-bookings")==="soon";
 var today=new Date(); today.setHours(0,0,0,0);
 function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
 function key(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
@@ -440,12 +455,12 @@ function renderMonth(){
       cell=el("div","cal-day closed"); cell.setAttribute("aria-label",date.toLocaleDateString(T.locale,{weekday:"long",day:"numeric",month:"long"})+": "+T.na);
       cell.append(el("span","cal-num",String(d)),el("span","cal-na",T.na)); grid.append(cell); continue;
     } else if(here.length&&date>=today){
-      cell=el("button","cal-day has "+here[0].type+(here[0].people>=MAX?" full":"")); cell.type="button";
-      (function(x){cell.addEventListener("click",function(){join(x)})})(here[0]);
+      cell=el(SOON?"div":"button","cal-day has "+here[0].type+(here[0].people>=MAX?" full":""));
+      if(!SOON){cell.type="button";(function(x){cell.addEventListener("click",function(){join(x)})})(here[0]);}
       cell.setAttribute("aria-label",date.toLocaleDateString(T.locale,{weekday:"long",day:"numeric",month:"long"})+": "+here.map(function(x){return tourName(x)+", "+x.people+"/"+MAX+" "+T.booked}).join("; "));
     } else cell=el("div","cal-day"+(date<today?" past":""));
     cell.append(el("span","cal-num",String(d)));
-    if(date>=today)here.forEach(function(x){cell.append(el("span","cal-count",x.people+"/"+MAX));if(x.people===0)cell.append(el("span","cal-open",T.open))});
+    if(date>=today)here.forEach(function(x){cell.append(el("span","cal-count",x.people+"/"+MAX));if(x.people===0&&!SOON)cell.append(el("span","cal-open",T.open))});
     grid.append(cell);
   }
   var m=view.getFullYear()*12+view.getMonth();
@@ -460,8 +475,8 @@ function renderList(){
     var li=el("li","cal-item "+x.type+(x.people>=MAX?" full":""));
     var d=el("div","d");
     d.append(el("span","tn",tourName(x)),el("span","dt",x.date.toLocaleDateString(T.locale,{weekday:"long",day:"numeric",month:"long"})));
-    var c=el("div","c"); var b=el("b",null,x.people+"/"+MAX); if(x.people===0)c.append(b," · "+T.open_long);else c.append(b," "+T.booked+" · "+left(x));
-    var btn=el("button","cal-join",x.people>=MAX?T.full:T.join); btn.type="button"; btn.disabled=x.people>=MAX;
+    var c=el("div","c"); var b=el("b",null,x.people+"/"+MAX); if(x.people===0)c.append(b,SOON?"":" · "+T.open_long);else c.append(b," "+T.booked+" · "+left(x));
+    var btn=el("button","cal-join",x.people>=MAX?T.full:(SOON?T.soon:T.join)); btn.type="button"; btn.disabled=SOON||x.people>=MAX;
     btn.addEventListener("click",function(){join(x)});
     var bar=el("div","cal-bar"); var i=el("i"); i.style.width=(x.people/MAX*100)+"%"; bar.append(i);
     li.append(d,c,btn,bar); list.append(li);
