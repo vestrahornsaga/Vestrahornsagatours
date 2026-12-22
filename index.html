@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vestrahorn Saga Tours – Private hikes, Viking village & bonfire in Iceland</title>
-<meta name="description" content="Private guided tours at Vestrahorn and Stokksnes, Iceland: mountain hike or easy afternoon walk, ending by the bonfire in the Viking village with a drink, a snack and Viking sagas. From March 2027.">
+<title>Vestrahorn Saga Tours – Small-group hikes, Viking village & bonfire in Iceland</title>
+<meta name="description" content="Small-group guided tours (max. 10) at Vestrahorn and Stokksnes, Iceland: mountain hike or easy afternoon walk, ending by the bonfire in the Viking village with a drink, a snack and Viking sagas. From March 2027.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Vestrahorn Saga Tours – Private hikes, Viking village & bonfire in Iceland">
-<meta property="og:description" content="Private guided tours at Vestrahorn and Stokksnes, Iceland: mountain hike or easy afternoon walk, ending by the bonfire in the Viking village with a drink, a snack and Viking sagas. From March 2027.">
+<meta property="og:title" content="Vestrahorn Saga Tours – Small-group hikes, Viking village & bonfire in Iceland">
+<meta property="og:description" content="Small-group guided tours (max. 10) at Vestrahorn and Stokksnes, Iceland: mountain hike or easy afternoon walk, ending by the bonfire in the Viking village with a drink, a snack and Viking sagas. From March 2027.">
 <meta property="og:image" content="https://vestrahorn-saga-tours.vercel.app/assets/hero-viking-village.jpg">
 <meta property="og:image:width" content="1400">
 <meta property="og:image:height" content="1050">
@@ -21,8 +21,15 @@
 <link rel="alternate" hreflang="es" href="https://vestrahorn-saga-tours.vercel.app/es/">
 <link rel="alternate" hreflang="is" href="https://vestrahorn-saga-tours.vercel.app/is/">
 <link rel="alternate" hreflang="x-default" href="https://vestrahorn-saga-tours.vercel.app/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Montserrat;font-style:normal;font-weight:500 700;font-display:swap;src:url(/assets/fonts/montserrat-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+h2{line-height:1.2}h3{line-height:1.3}
+.mnav{display:none}
+@media (max-width: 900px){.mnav{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:2px 24px 10px;margin:0 -24px;width:calc(100% + 48px);box-sizing:border-box;font-family:Montserrat,sans-serif;font-weight:500;font-size:13px}.mnav::-webkit-scrollbar{display:none}.mnav a{flex:0 0 auto;padding:6px 12px;border-radius:999px;background:#f3eff7;color:#231f29;text-decoration:none}}
+</style>
 <style>
 body{margin:0;background:#ffffff}
 a{color:#4a2c6e}a:hover{color:#2f1a47}
@@ -56,14 +63,14 @@ img,video{max-width:100%}
 .cal-day.has{cursor:pointer;color:#ffffff;position:relative;align-items:center;justify-content:center}
 .cal-day.has.v{background:#4a2c6e}.cal-day.has.s{background:#2f7a8a}.cal-day.has.full{opacity:.55}
 .cal-day.has:hover{outline:3px solid #231f29;outline-offset:1px}
-.cal-day.has .cal-num{position:absolute;top:4px;left:6px;font-size:11px;opacity:.85}
+.cal-day.has .cal-num{position:absolute;top:4px;left:6px;font-size:11px}
 .cal-count{font-family:Montserrat,sans-serif;font-weight:700;font-size:15px;line-height:1.1;text-align:center}
 .cal-num{font-weight:600;font-size:13px}
 .cal-legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-size:13px;color:#4d4656}
 .cal-legend span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
 .cal-list{display:flex;flex-direction:column;gap:10px;margin:0;padding:0;list-style:none}
 .cal-item{--t:#4a2c6e;--tb:#f3eef8;background:var(--tb);border:1px solid var(--t);border-left:8px solid var(--t);border-radius:10px;padding:14px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
-.cal-item.s{--t:#2f7a8a;--tb:#eaf4f5}.cal-item.full{opacity:.7}
+.cal-item.s{--t:#2f7a8a;--tb:#eaf4f5}.cal-item.s .tn{color:#276b79}.cal-item.full{opacity:.7}
 .cal-item .d{min-width:0;flex:1 1 180px;display:flex;flex-direction:column;gap:2px}
 .cal-item .tn{font-family:Montserrat,sans-serif;font-weight:700;font-size:18px;color:var(--t);line-height:1.2}
 .cal-item .dt{font-weight:600;font-size:15px;color:#231f29}
@@ -121,7 +128,7 @@ img,video{max-width:100%}
 <div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
 <a href="#top" aria-label="Vestrahorn Saga Tours" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #4a2c6e">
 <svg width="34" height="24" viewBox="0 0 34 24" aria-hidden="true"><path d="M1 23 L9 9 L13 14 L19 2 L25 12 L28 8 L33 23 Z" fill="#4a2c6e"></path></svg>
-<span class="logo-text" style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.14em">VESTRAHORN <span style="font-weight: 500; color: #8a7fa0">SAGA TOURS</span></span>
+<span class="logo-text" style="font-family: Montserrat, sans-serif; font-weight: 700; font-size: 19px; letter-spacing: 0.14em">VESTRAHORN <span style="font-weight: 500; color: #756a8c">SAGA TOURS</span></span>
 </a>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; font-family: Montserrat, sans-serif; font-weight: 500; font-size: 14px">
 <a class="nav-link" href="#tours" style="color: #231f29; text-decoration: none">Tours</a>
@@ -135,16 +142,17 @@ img,video{max-width:100%}
 <a href="#contact" style="padding: 10px 18px; background: #4a2c6e; color: #ffffff; text-decoration: none; border-radius: 6px">Book a tour</a>
 <span class="lang-switch" style="display: inline-flex; gap: 14px; align-items: center"><span aria-current="true" style="color: #4a2c6e; font-weight: 700; display: inline-flex; align-items: center; gap: 5px"><svg width="20" height="14" viewBox="0 0 60 42" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"><clipPath id="fl-gb-t"><path d="M30,21 h30 v21 z v21 h-30 z h-30 v-21 z v-21 h30 z"/></clipPath><rect width="60" height="42" fill="#012169"/><path d="M0,0 L60,42 M60,0 L0,42" stroke="#fff" stroke-width="8"/><path d="M0,0 L60,42 M60,0 L0,42" clip-path="url(#fl-gb-t)" stroke="#C8102E" stroke-width="5"/><path d="M30,0 v42 M0,21 h60" stroke="#fff" stroke-width="12"/><path d="M30,0 v42 M0,21 h60" stroke="#C8102E" stroke-width="7"/></svg>EN</span><a href="/es/" hreflang="es" lang="es" title="Español" style="color: #6b6473; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 5px"><svg width="20" height="14" viewBox="0 0 30 21" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"><rect width="30" height="21" fill="#AA151B"/><rect y="5.25" width="30" height="10.5" fill="#F1BF00"/></svg>ES</a><a href="/is/" hreflang="is" lang="is" title="Íslenska" style="color: #6b6473; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 5px"><svg width="20" height="14" viewBox="0 0 25 18" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)"><rect width="25" height="18" fill="#02529C"/><path d="M0 9h25M9 0v18" stroke="#fff" stroke-width="4"/><path d="M0 9h25M9 0v18" stroke="#DC1E35" stroke-width="2"/></svg>IS</a></span>
 </nav>
+<nav class="mnav" aria-label="Main (mobile)"><a href="#tours">Tours</a><a href="#village">Viking Village</a><a href="#video">Video</a><a href="#gallery">Gallery</a><a href="#info">Practical info</a><a href="#guide">Your guide</a><a href="#faq">FAQ</a><a href="#calendar">Calendar</a></nav>
 </div>
 </header>
 
 <section id="top" style="position: relative; min-height: 600px; display: flex; align-items: center; overflow: hidden">
-<img src="/assets/hero-viking-village.jpg" alt="Gravel path leading to the Viking village beneath the peaks of Vestrahorn" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 70%">
+<picture><source media="(max-width: 640px)" srcset="/assets/hero-viking-village-m.jpg"><img src="/assets/hero-viking-village.jpg" alt="Gravel path leading to the Viking village beneath the peaks of Vestrahorn" fetchpriority="high" width="1400" height="1050" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 70%"></picture>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(20,14,28,0.5)"></div>
 <div style="position: relative; width: 100%; max-width: 1200px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; color: #ffffff">
-<p style="margin: 0 0 14px; display: inline-block; padding: 6px 14px; background: rgba(255,255,255,0.16); border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em">NEW · PRIVATE GUIDED TOURS FROM MARCH 2027</p>
+<p style="margin: 0 0 14px; display: inline-block; padding: 6px 14px; background: rgba(255,255,255,0.16); border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: 0.08em">NEW · SMALL-GROUP GUIDED TOURS FROM MARCH 2027</p>
 <h1 style="margin: 0; max-width: 760px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 54px; line-height: 1.1">Hike, explore and gather by the fire at Vestrahorn</h1>
-<p style="margin: 20px 0 32px; max-width: 620px; font-size: 18px; color: #f1ecf6">Vestrahorn Saga Tours are small, private tours led by a local guide who lives here. Choose the complete mountain day or an easy afternoon on the Stokksnes peninsula, then end the day in the Viking village around the bonfire, with a drink, a snack and Viking sagas.</p>
+<p style="margin: 20px 0 32px; max-width: 620px; font-size: 18px; color: #f1ecf6">Vestrahorn Saga Tours are small-group tours (max. 10 people) led by a local guide who lives here. Choose the complete mountain day or an easy afternoon on the Stokksnes peninsula, then end the day in the Viking village around the bonfire, with a drink, a snack and Viking sagas.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <a href="#tours" style="padding: 14px 26px; background: #ffffff; color: #4a2c6e; text-decoration: none; font-family: Montserrat, sans-serif; font-weight: 600; border-radius: 6px">Choose your Saga Tour</a>
 <a href="#contact" style="padding: 14px 26px; border: 2px solid #ffffff; color: #ffffff; text-decoration: none; font-family: Montserrat, sans-serif; font-weight: 600; border-radius: 6px">Send us a message</a>
@@ -250,26 +258,26 @@ img,video{max-width:100%}
 <h2 style="margin: 0 0 12px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 38px">Vestrahorn and Stokksnes through the seasons</h2>
 <p style="margin: 0; color: #4d4656; font-size: 17px; max-width: 60ch">Every photo here was taken by your guide, around Vestrahorn, Stokksnes and the Viking village. Tap a photo to see it bigger.</p>
 <div class="gal-grid" id="gal-grid">
-<button type="button" class="gal-item" data-i="0"><img src="/assets/Gallery/thumbs/01-mirror-beach-hiker.jpg" data-full="/assets/Gallery/01-mirror-beach-hiker.jpg" alt="Walking the mirror beach of Stokksnes" loading="lazy"><span>Walking the mirror beach of Stokksnes</span></button>
-<button type="button" class="gal-item" data-i="1"><img src="/assets/Gallery/thumbs/02-vestrahorn-summer.jpg" data-full="/assets/Gallery/02-vestrahorn-summer.jpg" alt="Vestrahorn on a summer day" loading="lazy"><span>Vestrahorn on a summer day</span></button>
-<button type="button" class="gal-item" data-i="2"><img src="/assets/Gallery/thumbs/03-northern-lights-swirl.jpg" data-full="/assets/Gallery/03-northern-lights-swirl.jpg" alt="Northern lights over Vestrahorn" loading="lazy"><span>Northern lights over Vestrahorn</span></button>
-<button type="button" class="gal-item" data-i="3"><img src="/assets/Gallery/thumbs/04-viking-guardian.jpg" data-full="/assets/Gallery/04-viking-guardian.jpg" alt="A wooden Viking guardian in the village" loading="lazy"><span>A wooden Viking guardian in the village</span></button>
-<button type="button" class="gal-item" data-i="4"><img src="/assets/Gallery/thumbs/05-stokksnes-dunes-sunset.jpg" data-full="/assets/Gallery/05-stokksnes-dunes-sunset.jpg" alt="Golden light over the Stokksnes dunes" loading="lazy"><span>Golden light over the Stokksnes dunes</span></button>
-<button type="button" class="gal-item" data-i="5"><img src="/assets/Gallery/thumbs/06-guide-sergi-winter.jpg" data-full="/assets/Gallery/06-guide-sergi-winter.jpg" alt="Your guide, Sergi, at Stokksnes in winter" loading="lazy"><span>Your guide, Sergi, at Stokksnes in winter</span></button>
-<button type="button" class="gal-item" data-i="6"><img src="/assets/Gallery/thumbs/07-black-sand-waves.jpg" data-full="/assets/Gallery/07-black-sand-waves.jpg" alt="Black sand and waves at Stokksnes" loading="lazy"><span>Black sand and waves at Stokksnes</span></button>
-<button type="button" class="gal-item" data-i="7"><img src="/assets/Gallery/thumbs/08-viking-ship-snowstorm.jpg" data-full="/assets/Gallery/08-viking-ship-snowstorm.jpg" alt="The Viking ship in a snowstorm" loading="lazy"><span>The Viking ship in a snowstorm</span></button>
-<button type="button" class="gal-item" data-i="8"><img src="/assets/Gallery/thumbs/09-spring-flowers-reflection.jpg" data-full="/assets/Gallery/09-spring-flowers-reflection.jpg" alt="Spring flowers and mountain reflections" loading="lazy"><span>Spring flowers and mountain reflections</span></button>
-<button type="button" class="gal-item" data-i="9"><img src="/assets/Gallery/thumbs/10-vestrahorn-reflection.jpg" data-full="/assets/Gallery/10-vestrahorn-reflection.jpg" alt="Vestrahorn reflected on the wet sand" loading="lazy"><span>Vestrahorn reflected on the wet sand</span></button>
-<button type="button" class="gal-item" data-i="10"><img src="/assets/Gallery/thumbs/11-wild-reindeer.jpg" data-full="/assets/Gallery/11-wild-reindeer.jpg" alt="Wild reindeer below the mountain" loading="lazy"><span>Wild reindeer below the mountain</span></button>
-<button type="button" class="gal-item" data-i="11"><img src="/assets/Gallery/thumbs/12-on-board-viking-ship.jpg" data-full="/assets/Gallery/12-on-board-viking-ship.jpg" alt="On board the Viking ship" loading="lazy"><span>On board the Viking ship</span></button>
-<button type="button" class="gal-item" data-i="12"><img src="/assets/Gallery/thumbs/13-sunset-reflections.jpg" data-full="/assets/Gallery/13-sunset-reflections.jpg" alt="Sunset reflections at Stokksnes" loading="lazy"><span>Sunset reflections at Stokksnes</span></button>
-<button type="button" class="gal-item" data-i="13"><img src="/assets/Gallery/thumbs/14-vestrahorn-winter.jpg" data-full="/assets/Gallery/14-vestrahorn-winter.jpg" alt="Vestrahorn in winter white" loading="lazy"><span>Vestrahorn in winter white</span></button>
-<button type="button" class="gal-item" data-i="14"><img src="/assets/Gallery/thumbs/15-view-from-the-ridge.jpg" data-full="/assets/Gallery/15-view-from-the-ridge.jpg" alt="The view from the ridge over the bay" loading="lazy"><span>The view from the ridge over the bay</span></button>
-<button type="button" class="gal-item" data-i="15"><img src="/assets/Gallery/thumbs/16-viking-longhouse.jpg" data-full="/assets/Gallery/16-viking-longhouse.jpg" alt="A turf longhouse at the foot of the mountain" loading="lazy"><span>A turf longhouse at the foot of the mountain</span></button>
-<button type="button" class="gal-item" data-i="16"><img src="/assets/Gallery/thumbs/17-rainbow-slopes.jpg" data-full="/assets/Gallery/17-rainbow-slopes.jpg" alt="A rainbow over the slopes" loading="lazy"><span>A rainbow over the slopes</span></button>
-<button type="button" class="gal-item" data-i="17"><img src="/assets/Gallery/thumbs/18-jagged-peaks.jpg" data-full="/assets/Gallery/18-jagged-peaks.jpg" alt="Brunnhorn, the &quot;Batman mountain&quot;" loading="lazy"><span>Brunnhorn, the &quot;Batman mountain&quot;</span></button>
-<button type="button" class="gal-item" data-i="18"><img src="/assets/Gallery/thumbs/19-snow-reflections.jpg" data-full="/assets/Gallery/19-snow-reflections.jpg" alt="Snow and reflections" loading="lazy"><span>Snow and reflections</span></button>
-<button type="button" class="gal-item" data-i="19"><img src="/assets/Gallery/thumbs/20-viking-ship-bow.jpg" data-full="/assets/Gallery/20-viking-ship-bow.jpg" alt="At the bow of the Viking ship" loading="lazy"><span>At the bow of the Viking ship</span></button>
+<button type="button" class="gal-item" data-i="0"><img src="/assets/Gallery/thumbs/01-mirror-beach-hiker.jpg" width="600" height="1051" data-full="/assets/Gallery/01-mirror-beach-hiker.jpg" alt="Walking the mirror beach of Stokksnes" loading="lazy"><span>Walking the mirror beach of Stokksnes</span></button>
+<button type="button" class="gal-item" data-i="1"><img src="/assets/Gallery/thumbs/02-vestrahorn-summer.jpg" width="600" height="450" data-full="/assets/Gallery/02-vestrahorn-summer.jpg" alt="Vestrahorn on a summer day" loading="lazy"><span>Vestrahorn on a summer day</span></button>
+<button type="button" class="gal-item" data-i="2"><img src="/assets/Gallery/thumbs/03-northern-lights-swirl.jpg" width="600" height="800" data-full="/assets/Gallery/03-northern-lights-swirl.jpg" alt="Northern lights over Vestrahorn" loading="lazy"><span>Northern lights over Vestrahorn</span></button>
+<button type="button" class="gal-item" data-i="3"><img src="/assets/Gallery/thumbs/04-viking-guardian.jpg" width="600" height="900" data-full="/assets/Gallery/04-viking-guardian.jpg" alt="A wooden Viking guardian in the village" loading="lazy"><span>A wooden Viking guardian in the village</span></button>
+<button type="button" class="gal-item" data-i="4"><img src="/assets/Gallery/thumbs/05-stokksnes-dunes-sunset.jpg" width="600" height="450" data-full="/assets/Gallery/05-stokksnes-dunes-sunset.jpg" alt="Golden light over the Stokksnes dunes" loading="lazy"><span>Golden light over the Stokksnes dunes</span></button>
+<button type="button" class="gal-item" data-i="5"><img src="/assets/Gallery/thumbs/06-guide-sergi-winter.jpg" width="600" height="800" data-full="/assets/Gallery/06-guide-sergi-winter.jpg" alt="Your guide, Sergi, at Stokksnes in winter" loading="lazy"><span>Your guide, Sergi, at Stokksnes in winter</span></button>
+<button type="button" class="gal-item" data-i="6"><img src="/assets/Gallery/thumbs/07-black-sand-waves.jpg" width="600" height="450" data-full="/assets/Gallery/07-black-sand-waves.jpg" alt="Black sand and waves at Stokksnes" loading="lazy"><span>Black sand and waves at Stokksnes</span></button>
+<button type="button" class="gal-item" data-i="7"><img src="/assets/Gallery/thumbs/08-viking-ship-snowstorm.jpg" width="600" height="900" data-full="/assets/Gallery/08-viking-ship-snowstorm.jpg" alt="The Viking ship in a snowstorm" loading="lazy"><span>The Viking ship in a snowstorm</span></button>
+<button type="button" class="gal-item" data-i="8"><img src="/assets/Gallery/thumbs/09-spring-flowers-reflection.jpg" width="600" height="800" data-full="/assets/Gallery/09-spring-flowers-reflection.jpg" alt="Spring flowers and mountain reflections" loading="lazy"><span>Spring flowers and mountain reflections</span></button>
+<button type="button" class="gal-item" data-i="9"><img src="/assets/Gallery/thumbs/10-vestrahorn-reflection.jpg" width="600" height="800" data-full="/assets/Gallery/10-vestrahorn-reflection.jpg" alt="Vestrahorn reflected on the wet sand" loading="lazy"><span>Vestrahorn reflected on the wet sand</span></button>
+<button type="button" class="gal-item" data-i="10"><img src="/assets/Gallery/thumbs/11-wild-reindeer.jpg" width="600" height="800" data-full="/assets/Gallery/11-wild-reindeer.jpg" alt="Wild reindeer below the mountain" loading="lazy"><span>Wild reindeer below the mountain</span></button>
+<button type="button" class="gal-item" data-i="11"><img src="/assets/Gallery/thumbs/12-on-board-viking-ship.jpg" width="600" height="900" data-full="/assets/Gallery/12-on-board-viking-ship.jpg" alt="On board the Viking ship" loading="lazy"><span>On board the Viking ship</span></button>
+<button type="button" class="gal-item" data-i="12"><img src="/assets/Gallery/thumbs/13-sunset-reflections.jpg" width="600" height="450" data-full="/assets/Gallery/13-sunset-reflections.jpg" alt="Sunset reflections at Stokksnes" loading="lazy"><span>Sunset reflections at Stokksnes</span></button>
+<button type="button" class="gal-item" data-i="13"><img src="/assets/Gallery/thumbs/14-vestrahorn-winter.jpg" width="600" height="450" data-full="/assets/Gallery/14-vestrahorn-winter.jpg" alt="Vestrahorn in winter white" loading="lazy"><span>Vestrahorn in winter white</span></button>
+<button type="button" class="gal-item" data-i="14"><img src="/assets/Gallery/thumbs/15-view-from-the-ridge.jpg" width="600" height="800" data-full="/assets/Gallery/15-view-from-the-ridge.jpg" alt="The view from the ridge over the bay" loading="lazy"><span>The view from the ridge over the bay</span></button>
+<button type="button" class="gal-item" data-i="15"><img src="/assets/Gallery/thumbs/16-viking-longhouse.jpg" width="600" height="800" data-full="/assets/Gallery/16-viking-longhouse.jpg" alt="A turf longhouse at the foot of the mountain" loading="lazy"><span>A turf longhouse at the foot of the mountain</span></button>
+<button type="button" class="gal-item" data-i="16"><img src="/assets/Gallery/thumbs/17-rainbow-slopes.jpg" width="600" height="800" data-full="/assets/Gallery/17-rainbow-slopes.jpg" alt="A rainbow over the slopes" loading="lazy"><span>A rainbow over the slopes</span></button>
+<button type="button" class="gal-item" data-i="17"><img src="/assets/Gallery/thumbs/18-jagged-peaks.jpg" width="600" height="800" data-full="/assets/Gallery/18-jagged-peaks.jpg" alt="Brunnhorn, the &quot;Batman mountain&quot;" loading="lazy"><span>Brunnhorn, the &quot;Batman mountain&quot;</span></button>
+<button type="button" class="gal-item" data-i="18"><img src="/assets/Gallery/thumbs/19-snow-reflections.jpg" width="600" height="800" data-full="/assets/Gallery/19-snow-reflections.jpg" alt="Snow and reflections" loading="lazy"><span>Snow and reflections</span></button>
+<button type="button" class="gal-item" data-i="19"><img src="/assets/Gallery/thumbs/20-viking-ship-bow.jpg" width="600" height="900" data-full="/assets/Gallery/20-viking-ship-bow.jpg" alt="At the bow of the Viking ship" loading="lazy"><span>At the bow of the Viking ship</span></button>
 </div>
 </div>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Gallery">
@@ -284,7 +292,7 @@ img,video{max-width:100%}
 <h2 style="margin: 0 0 32px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 38px">Practical information</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
 <div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Meeting point</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Viking Cafe, Horni, 781 Höfn. The Vestrahorn Saga Tour starts at 10:00 and the Stokksnes Saga Tour at 13:00. Both finish around 18:00.</p></div>
-<div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Group size</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Small groups of 2 to 10 people. Travelling solo? Send a request anyway and we'll try to match you with a group (tours run with a minimum of 2 people). Private group prices on request. Groups of 5 or more booking together get 10% off.</p></div>
+<div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Group size</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Small groups of 2 to 10 people. Travelling solo? Send a request anyway and we'll try to match you with a group (tours run with a minimum of 2 people). Want the tour just for your group? Ask us for a private tour price. Groups of 5 or more booking together get 10% off.</p></div>
 <div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Languages</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Guided in English or Spanish.</p></div>
 <div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">Payment and cancellation</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Pay on the day at the Viking Cafe, card accepted. No prepayment needed. Free cancellation: if your plans change, please let us know as soon as possible, at least 24 hours before, so we can give your place to someone else. We'll send you a reminder 48 hours before the tour.</p></div>
 <div style="padding: 24px; border: 1px solid #ece8f0; border-radius: 10px"><h3 style="margin: 0 0 8px; font-family: Montserrat, sans-serif; font-size: 18px">What to bring</h3><p style="margin: 0; color: #4d4656; font-size: 15px">Hiking boots, waterproof jacket and trousers, warm layers, hat and gloves, water, and your own food for the day (no meals are included).</p></div>
@@ -367,7 +375,7 @@ img,video{max-width:100%}
 <div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 32px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
 <div>
 <p style="margin: 0 0 12px; display: flex; align-items: center; gap: 10px; color: #ffffff"><svg width="30" height="21" viewBox="0 0 34 24" aria-hidden="true"><path d="M1 23 L9 9 L13 14 L19 2 L25 12 L28 8 L33 23 Z" fill="#ffffff"></path></svg><span style="font-family: Montserrat, sans-serif; font-weight: 700; letter-spacing: 0.14em">VESTRAHORN SAGA TOURS</span></p>
-<p style="margin: 0">Private guided tours at Vestrahorn and Stokksnes, Iceland. Mountain hike or easy afternoon walk, then a bonfire in the Viking village with a drink, a snack and Viking sagas.</p>
+<p style="margin: 0">Small-group guided tours at Vestrahorn and Stokksnes, Iceland. Mountain hike or easy afternoon walk, then a bonfire in the Viking village with a drink, a snack and Viking sagas.</p>
 </div>
 <div>
 <h3 style="margin: 0 0 10px; color: #ffffff; font-family: Montserrat, sans-serif; font-size: 15px">Saga Tours</h3>
