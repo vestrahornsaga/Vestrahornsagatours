@@ -314,7 +314,6 @@ html:not([data-bookings="soon"]) .bk-soon{display:none !important}
 
 <section aria-label="Wild Iceland" style="position: relative; height: 460px; overflow: hidden">
 <img src="/assets/sheep-vestrahorn.jpg" loading="lazy" alt="Icelandic sheep grazing on a green ridge in front of Vestrahorn" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 58%">
-<video class="wild-vid" data-src="/assets/wild-horses.mp4" poster="/assets/horses-poster.jpg" muted loop playsinline preload="none" aria-label="Icelandic horses running on the track below Vestrahorn" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%; display: none"></video>
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(20,14,28,0.65), rgba(20,14,28,0) 55%)"></div>
 <p style="position: absolute; left: 0; right: 0; bottom: 0; max-width: 1200px; margin: 0 auto; padding: 0 24px 36px; box-sizing: border-box; color: #ffffff; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 30px">Wild Iceland, right on our doorstep</p>
 </section>
@@ -519,6 +518,5 @@ lb.addEventListener("touchstart",function(e){x0=e.touches[0].clientX},{passive:t
 lb.addEventListener("touchend",function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)show(cur+(dx<0?1:-1));x0=null});
 })();
 </script>
-<script>(function(){var v=document.querySelector(".wild-vid");if(!v||!window.matchMedia("(min-width: 641px)").matches||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;var go=function(){v.src=v.dataset.src;v.style.display="block";var p=v.play();if(p&&p.catch)p.catch(function(){});};if("IntersectionObserver"in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();go();}},{rootMargin:"300px"});io.observe(v.parentNode);}else go();})();</script>
 </body>
 </html>
